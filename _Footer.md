@@ -16,7 +16,7 @@
 
 ### ## recommendation and review : the user can add a his own review and give him a recommendation.
 
-### ## Technologies Used:
+Technologies Used:
 ### ## 1-Backend Framework: Node.js with  with a RESTful API architecture.
 ### ## 2-Database: MySql
 ### ## 3-Xampp
