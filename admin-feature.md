@@ -1,6 +1,5 @@
-Here’s a refined explanation for your GitHub Wiki:
 
----
+
 
 ### Admin Controller (`admin.controller.js`)
 
