@@ -7,7 +7,7 @@ The insurance module provides a simple API that lists insurance options and hand
 
 /options (GET) - Lists the available insurance options.
 /purchase (POST) - Purchases insurance for a specific product with a selected coverage type.
-1. Database Configuration (db/models/fun.js)
+### 1. Database Configuration (db/models/fun.js)
 Path: db/models/fun.js
 
 This file sets up Sequelize, an ORM (Object-Relational Mapping) tool that connects the application to the database.
