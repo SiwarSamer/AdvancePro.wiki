@@ -1,5 +1,5 @@
 
-# ## Distance Calculation API Overview
+#  Distance Calculation API Overview
 
 This project includes an API service that calculates the distance between a user’s location and the pickup location of an item (e.g., a dress) using the Google Maps Distance Matrix API. This functionality is implemented in two main modules:
 
@@ -8,7 +8,7 @@ This project includes an API service that calculates the distance between a user
 
 ---
 
-## ### 1. `locationService.js`
+ ### 1. `locationService.js`
 
 **Path:** `src/modules/services/locationService.js`
 
@@ -57,7 +57,7 @@ module.exports = { calculateDistance };
 ## **Environment Variable:**
 - `GOOGLE_MAPS_API_KEY` - The API key for Google Maps.
 
-### ### 2. `logistics.routes.js`
+ ### 2. `logistics.routes.js`
 
 **Path:** `src/modules/routes/logistics.routes.js`
 
@@ -110,7 +110,7 @@ router.get('/distance/:dressId', async (req, res) => {
 module.exports = router;
 ```
 
-### ### 3. Database Schema (Dress Model)
+ ### 3. Database Schema (Dress Model)
 
 **Path:** `db/models/dress.model.js`
 
